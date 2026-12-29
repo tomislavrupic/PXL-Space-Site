@@ -13,14 +13,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Space-Site/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=023">
   <title>PXL Space / Pixel Records</title>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav wrap">
   <a class="brand" href="https://tomislav-rupic.com/" aria-label="Pixel Records home"><span class="brand-mark" aria-hidden="true">PXL</span><span>PIXEL RECORDS<span class="brand-sub">EFFECTS / 2127</span></span></a>
-  <nav aria-label="Main navigation"><a href="#instrument">The effect</a><a href="#listen">Watch + listen</a><a class="nav-download" href="#download">Availability <span aria-hidden="true">↘</span></a></nav>
+  <nav aria-label="Main navigation"><a href="#instrument">The effect</a><a href="#listen">Watch + listen</a><a class="nav-download" href="#download">Download <span aria-hidden="true">↘</span></a></nav>
 </header>
 <main id="main">
   <section class="hero wrap" aria-labelledby="title">
@@ -41,10 +41,18 @@
 <section class="test"><div><small>Signal test &nbsp; / &nbsp; 01</small><strong>One hit, four paths</strong></div><button class="go" aria-label="Play audio">▶</button><audio preload="metadata" src="impact.mp3"></audio><div class="stages"><button data-t="0">01 &nbsp; Dry</button><button data-t="2">02 &nbsp; Tape</button><button data-t="6">03 &nbsp; Tape + Space</button><button data-t="11">04 &nbsp; Last Ferry</button></div><span class="time">00 / 18 s</span></section>
 </div></section>
 <section class="download wrap section" id="download"><div class="download-heading"><span class="eyebrow">03 / IN YOUR STUDIO</span><h2>Bring it into<br>your DAW<span>.</span></h2></div>
-<div class="download-panel"><div class="release-label"><span class="status-light"></span>PXL SPACE <strong>0.2.3</strong></div><h3>Mac &amp; Windows</h3>
-<a class="button primary" id="mac" aria-disabled="true">macOS · Apple Silicon / AU + VST3</a>
-<a class="button primary" id="win" aria-disabled="true">Windows · x64 / VST3</a><p id="notice">Preview only · Downloads coming later</p></div></section>
-<section class="setup wrap section"><h2>Setup.</h2><div class="faq"><details><summary>Installation &amp; credits</summary>Mac · macOS 12 or later on Apple Silicon. Copy the component into ~/Library/Audio/Plug-Ins/Components or the VST3 into ~/Library/Audio/Plug-Ins/VST3.<br>Windows · Copy the entire PXL Space.vst3 folder to C:\Program Files\Common Files\VST3. Reopen your DAW and rescan plugins.<br>Built by Pixel Records.</details>
+<div class="download-panel"><div class="release-label"><span class="status-light"></span>PXL SPACE <strong>0.2.3</strong></div><h3>AU + VST3 for Mac</h3>
+<p>Apple silicon · macOS 12 or later</p>
+<a class="button primary" id="mac" href="https://github.com/tomislavrupic/PXL-Space-Site/releases/download/v0.2.3/PXL-Space-macOS.dmg">Download for Mac <span aria-hidden="true">↓</span></a>
+<p id="notice">Notarized by Apple · DMG · 130 MB</p>
+<div class="release-links"><a href="https://github.com/tomislavrupic/PXL-Space-Site/releases/download/v0.2.3/PXL-Space-0.2.3-Source.zip">Source code (AGPL)</a><a href="https://github.com/tomislavrupic/PXL-Space-Site/releases/download/v0.2.3/SHA256SUMS.txt">SHA-256 checksums</a></div>
+</div></section>
+<section class="setup wrap section"><h2>Setup.</h2><div class="faq"><details><summary>Install on Mac</summary>
+<div><p>Quit your DAW, back up any previous version and open the disk image. Copy the format your DAW uses into the folder below.</p>
+<p><strong>PXL Space.component</strong><br>~/Library/Audio/Plug-Ins/Components</p>
+<p><strong>PXL Space.vst3</strong><br>~/Library/Audio/Plug-Ins/VST3</p>
+<p>Reopen your DAW and rescan plugins. Look for PXL Space under Pixel Records.</p></div></details>
+<details><summary>Credits &amp; license</summary><div><p>Built by Pixel Records with JUCE and code from Knight Station and Knightcat by Knightsnare. The source archive includes the AGPL-3.0-or-later code, build instructions and license notices.</p></div></details>
 </div></section></main>
 <footer class="wrap"><a class="brand footer-brand" href="https://tomislav-rupic.com/"><span class="brand-mark">PXL</span> PIXEL RECORDS</a><p>Made by Tomislav Rupić.<br>Šibenik, Croatia.</p></footer><script>
 const $=s=>document.querySelector(s),v=$('#film'),a=$('audio'),btn=$('.go'),parts=[...document.querySelectorAll('[data-t]')];
